@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Política de Privacidade — Forbos Motorista</title>
+<title>Política de Privacidade — Forbos</title>
 <style>
   body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; max-width: 780px; margin: 40px auto; padding: 0 24px; color: #111; line-height: 1.6; }
   h1 { font-size: 28px; margin-bottom: 4px; }
@@ -21,66 +21,134 @@
 </head>
 <body>
 
-<h1>Política de Privacidade — Forbos Motorista</h1>
-<p class="meta">Última atualização: 21 de setembro de 2026</p>
+<h1>Política de Privacidade — Forbos</h1>
+<p class="meta">Última atualização: 7 de dezembro de 2026</p>
 
 <p>
-Esta Política de Privacidade descreve como o aplicativo <strong>Forbos Motorista</strong>
-("o App") coleta, usa, armazena e protege as informações dos motoristas que o utilizam
-durante suas viagens. O App é de uso exclusivo de motoristas vinculados a transportadoras
-clientes do ERP Forbos Logística ("Forbos" ou "nós").
+Esta Política de Privacidade descreve como o aplicativo <strong>Forbos</strong> ("o App")
+coleta, usa, armazena e protege as informações das pessoas que o utilizam. Até dezembro de
+2026, o App se chamava <strong>Forbos Motorista</strong>: é o mesmo aplicativo, com o mesmo
+identificador nas lojas (forbos.log.mobile).
+</p>
+<p>
+O App é de uso exclusivo de pessoas vinculadas a uma empresa cliente do ERP Forbos Logística
+(em geral, uma transportadora), identificadas pelo CPF. Hoje, ele é usado por:
+</p>
+<ul>
+  <li><strong>motoristas</strong> das transportadoras clientes, durante as viagens;</li>
+  <li><strong>gestores</strong> que autorizam as ordens de compra da empresa;</li>
+  <li><strong>funcionários que pedem suprimentos</strong> (produtos e serviços) à área de compras da empresa.</li>
+</ul>
+<p>
+O que cada pessoa vê no App depende do perfil de acesso cadastrado para ela. Nesta política,
+"Forbos" ou "nós" é a Forbos Tecnologia LTDA, e "a empresa" é a empresa cliente a que você
+está vinculado.
 </p>
 
 <h2>1. Quem é o controlador dos dados</h2>
 <p>
-O controlador dos dados tratados pelo App é a <strong>Forbos Tecnologia LTDA</strong>
-(CNPJ 30.554.135/0001-60), em conjunto com a transportadora empregadora do motorista.
-A transportadora é a responsável primária pelo cadastro do motorista no sistema e pelo
-tratamento dos dados operacionais da viagem. A Forbos atua como operadora, fornecendo
-a plataforma tecnológica.
+A empresa a que você está vinculado é a <strong>controladora</strong> dos dados operacionais
+tratados pelo App (viagens, jornada de trabalho, ordens de compra e solicitações de
+suprimentos). É ela que faz o seu cadastro no sistema e decide como esses dados são usados no
+ERP dela. Nesses dados, a <strong>Forbos Tecnologia LTDA</strong> (CNPJ 30.554.135/0001-60)
+atua como <strong>operadora</strong>: trata os dados em nome da empresa, fornecendo a
+plataforma tecnológica.
+</p>
+<p>
+Já os dados de acesso e de segurança do App são tratados pela Forbos como
+<strong>controladora</strong>: o CPF usado no login, o número de celular que recebe o código
+por WhatsApp, a identificação do aparelho, o token de notificação e os registros de acesso e
+de funcionamento do servidor.
 </p>
 
 <h2>2. Quais dados coletamos</h2>
 
 <h3>2.1 Dados de identificação</h3>
 <ul>
-  <li><strong>Nome completo</strong> do motorista (já cadastrado na transportadora)</li>
-  <li><strong>CPF</strong> — utilizado como login e para identificação única</li>
+  <li><strong>Nome completo</strong> do usuário (já cadastrado pela empresa)</li>
+  <li><strong>CPF</strong> — utilizado como login e para identificação única. Se você marcar a opção "Lembrar CPF" na tela de entrada (ela vem desmarcada), o CPF fica guardado nas preferências do App no aparelho, fora do armazenamento seguro do sistema, e aparece já preenchido na tela de entrada. Ele continua lá depois do logout e só é apagado quando você toca em Entrar com a opção desmarcada, ou quando o App é desinstalado. Em aparelho que outras pessoas também usam, deixe essa opção desmarcada.</li>
   <li><strong>Telefone celular</strong> — utilizado para envio do código de verificação por WhatsApp</li>
 </ul>
 
 <h3>2.2 Dados do dispositivo</h3>
 <ul>
-  <li>Identificador único do dispositivo (device ID) — para autenticação do aparelho</li>
-  <li>Modelo e plataforma (Android/iOS) — apenas para suporte técnico</li>
+  <li>Identificador do aparelho — usado na segurança do acesso ao App.</li>
+  <li>Nome e modelo do aparelho e plataforma (Android/iOS) — apenas para suporte técnico. No iPhone, o nome do aparelho pode ser o que o dono deu a ele nos ajustes e, por isso, conter o nome da pessoa.</li>
+  <li><strong>Token de notificação</strong> — código que o serviço de notificações do Google (Firebase Cloud Messaging) gera para o aparelho receber os avisos do App. Ele fica guardado em nossos servidores associado ao seu CPF e ao aparelho.</li>
 </ul>
+<p>
+O registro do aparelho em nossos servidores (identificador, nome e modelo e plataforma) não é
+apagado automaticamente; para pedir a remoção, use os contatos da seção 11.
+</p>
 
-<h3>2.3 Dados operacionais da viagem</h3>
+<h3>2.3 Dados operacionais da viagem (motoristas)</h3>
 <ul>
   <li>Dados da viagem atribuída (origem, destino, status, documentos vinculados)</li>
   <li>Respostas dadas a checklists operacionais (OK/NOK, observações)</li>
   <li>Eventos registrados durante a viagem (coleta, entrega, ocorrências)</li>
-  <li>Despesas lançadas (tipo, valor, data)</li>
+  <li>Despesas lançadas (tipo, valor, data do pagamento e observações, se você escrever alguma)</li>
 </ul>
 
-<h3>2.4 Dados sensíveis do contexto operacional</h3>
+<h3>2.4 Localização, fotos e comprovação de entrega (motoristas)</h3>
 <ul>
-  <li><strong>Localização precisa (GPS)</strong> — coletada no momento em que o motorista registra um evento ou uma despesa, para fins de georreferenciamento do lançamento</li>
-  <li><strong>Fotografias</strong> — capturadas pelo motorista como comprovantes de checklist, eventos de entrega e despesas</li>
-  <li><strong>Nome e documento de quem recebe a mercadoria</strong> (quando se aplica a um evento de entrega)</li>
+  <li><strong>Localização precisa (GPS)</strong> — coletada no momento em que o motorista registra um evento ou uma despesa, faz a leitura do odômetro ou abre a confirmação de uma parada da jornada, para fins de georreferenciamento do lançamento. Na tela do mapa da rota, a posição do aparelho é usada só para mostrá-la no mapa, no próprio aparelho, e não é enviada à Forbos.</li>
+  <li><strong>Fotografias</strong> — tiradas pelo motorista com a câmera do aparelho como comprovante dos checklists, de todo evento registrado na viagem (coleta, entrega, ocorrência), das despesas e, na leitura do odômetro, do painel do veículo</li>
+  <li><strong>Comprovação de entrega</strong> (quando o tipo de evento exige comprovação de entrega): nome de quem recebeu a mercadoria, o CPF ou RG dessa pessoa (opcional) e a nota de 1 a 5 estrelas que quem recebeu a mercadoria dá ao atendimento (opcional)</li>
 </ul>
 
-<h3>2.5 Dados de acesso ao servidor</h3>
+<h3>2.5 Jornada de trabalho e odômetro (motoristas)</h3>
+<ul>
+  <li><strong>Jornada do dia</strong>, mostrada na tela Minha Jornada: início e fim do expediente, tempo dirigindo, parado, em refeição e em descanso, as paradas do dia com horário, duração e, quando o sistema o identifica, o nome do local, o tempo sem sinal do rastreador e os alertas (por exemplo, de direção contínua ou de jornada excedida). Esses dados são calculados a partir dos sinais do rastreador do veículo; o App apenas os mostra.</li>
+  <li><strong>Resposta à confirmação de parada</strong>: quando o App pergunta o que você fazia durante uma parada, registramos a resposta escolhida (por exemplo, "Estava me alimentando"), o texto que você escrever, o período da parada, o que o sistema tinha registrado para essa parada quando a pergunta foi feita e se a sua resposta concorda com esse registro, o horário da resposta e a localização do aparelho no momento em que a pergunta é aberta, se você permitir o acesso à localização. A resposta fica registrada no sistema da empresa, porque faz parte do registro da sua jornada de trabalho.</li>
+  <li><strong>Leitura do odômetro</strong>, no início e no fim da viagem: a quilometragem digitada, a foto do painel e a localização do aparelho no momento da leitura, se você permitir o acesso à localização.</li>
+</ul>
+
+<h3>2.6 Ordens de compra (gestores)</h3>
+<ul>
+  <li><strong>Dados das ordens de compra</strong> que aguardam a sua autorização ou que já foram autorizadas, lidos do ERP da empresa: fornecedor (nome, CPF ou CNPJ e e-mails), itens e centro de custo, valores, cotação (com o nome do vendedor, quando houver), condições de pagamento e de entrega (com o endereço de entrega), observações da ordem, os nomes do comprador e do responsável pelo recebimento e o seu limite de alçada para autorizar. Nas ordens já autorizadas, o App mostra também o histórico: quem autorizou, quando, e para quais e-mails a ordem foi enviada. Esses dados são mostrados na tela e não ficam guardados no aparelho.</li>
+  <li><strong>Seu nome</strong>, conforme o seu cadastro de usuário no ERP da empresa, localizado pelo CPF. Ele aparece na tela de confirmação e fica registrado no controle de alterações do ERP como autor da autorização, com a data e a hora.</li>
+  <li><strong>Confirmação pela biometria ou pela senha do aparelho</strong> (Face ID, impressão digital, padrão ou senha de desbloqueio), pedida antes de cada autorização. Essa verificação é feita inteiramente pelo sistema do celular: o App recebe apenas a resposta "confirmado" ou "não confirmado". A biometria e a senha nunca são lidas, guardadas ou enviadas à Forbos; o servidor recebe somente a indicação de que a confirmação aconteceu.</li>
+  <li><strong>Registro de controle de cada autorização</strong>: seu CPF e o seu código de usuário no ERP, o número da ordem e o andamento do envio ao fornecedor (os endereços de e-mail que o servidor de e-mail aceitou, o identificador da mensagem e a hora do aceite). Se um e-mail enviado ainda não pôde ser registrado no ERP, o registro guarda também uma cópia dele (assunto, texto, destinatários e nome do anexo) até que isso aconteça. No aviso ao comprador, essa cópia inclui o seu nome e a data e a hora da autorização. Esse registro serve para que nenhuma autorização fique sem desfecho se houver uma falha no meio do caminho. Também registramos quais ordens já foram avisadas a você por notificação (CPF e número da ordem), para não repetir o aviso.</li>
+</ul>
+
+<h3>2.7 Solicitações de suprimentos (funcionários que pedem suprimentos)</h3>
+<ul>
+  <li><strong>Conteúdo da solicitação</strong>: empresa, produtos ou serviços pedidos, quantidades, centro de custo, data em que são necessários, descrição e observações digitadas.</li>
+  <li><strong>Autoria</strong>: a solicitação é registrada no ERP da empresa em seu nome, a partir do seu login.</li>
+  <li><strong>Andamento</strong> das solicitações que você fez, consultado no ERP para que você acompanhe pelo App.</li>
+</ul>
+<p>
+A solicitação fica guardada no aparelho enquanto você a prepara. Depois de enviada, ela continua
+no aparelho até o App confirmar, ao consultar o seu histórico de solicitações no servidor, que
+ela chegou (veja a seção 5). Isso permite que o App funcione mesmo sem internet. Pelo mesmo motivo, o App guarda no aparelho a lista
+de produtos e serviços, a de centros de custo e a de empresas, além do histórico e do detalhe
+das suas solicitações.
+</p>
+
+<h3>2.8 Dados de acesso ao servidor</h3>
 <ul>
   <li><strong>Endereço IP</strong> de onde o App se conecta</li>
   <li><strong>Identificação do programa que fez a requisição</strong> (user-agent)</li>
   <li><strong>Data e hora</strong>, <strong>endereço solicitado</strong> e <strong>resultado</strong> de cada acesso</li>
 </ul>
 <p>
-Esses registros são gravados automaticamente pelo servidor a cada acesso, sem nenhuma ação do
-motorista e sem depender de permissão no aparelho. O endereço solicitado pode conter o que foi
-digitado em uma busca dentro do App — por exemplo, o nome ou o documento de quem recebe a
-mercadoria, quando o motorista procura essa pessoa no cadastro.
+Esses registros são gravados automaticamente pelo servidor a cada acesso, sem nenhuma ação de
+quem usa o App e sem depender de permissão no aparelho. O endereço solicitado pode conter o que foi
+digitado em uma busca dentro do App — por exemplo, o nome da pessoa ou empresa que o motorista
+procura no cadastro ao lançar um evento com valor (o favorecido).
+</p>
+<p>
+Para suporte e diagnóstico, o servidor também grava registros de funcionamento. Eles guardam
+partes mascaradas dos seus dados de identificação: do CPF (junto com a empresa a que você está
+vinculado), do número de celular para o qual o código de verificação foi enviado e do
+identificador do aparelho. Também ficam registrados o código interno com que o ERP identifica
+você e os números dos registros envolvidos (viagem, documento, despesa, leitura do odômetro ou
+ordem de compra) e, nas respostas às confirmações de parada, o início da parada, o tipo de
+parada que o sistema tinha registrado, a resposta escolhida e se ela concorda com esse
+registro. No módulo de suprimentos, quando uma solicitação é criada, ficam registrados o número
+dela, o código interno da pessoa e da empresa no ERP e o número de itens. Em situações de erro,
+como uma solicitação recusada, ficam registrados o motivo, o código da empresa a que você está
+vinculado e parte do seu CPF, mascarada.
 </p>
 
 <h2>3. Para que usamos os dados</h2>
@@ -91,36 +159,64 @@ mercadoria, quando o motorista procura essa pessoa no cadastro.
     <th>Base legal (LGPD)</th>
   </tr>
   <tr>
-    <td>Autenticação do motorista (login por CPF)</td>
-    <td>Execução de contrato de trabalho / Legítimo interesse da transportadora</td>
+    <td>Autenticação do usuário (login por CPF)</td>
+    <td>Legítimo interesse da Forbos (Art. 7º, IX) — controle e segurança do acesso ao App</td>
   </tr>
   <tr>
     <td>Envio de código de verificação por WhatsApp</td>
-    <td>Segurança (Art. 7º, IX)</td>
+    <td>Legítimo interesse da Forbos (Art. 7º, IX) — segurança do acesso ao App</td>
   </tr>
   <tr>
     <td>Exibição das informações da viagem ativa</td>
     <td>Execução de contrato de trabalho</td>
   </tr>
   <tr>
-    <td>Registro de checklists, eventos e despesas</td>
+    <td>Registro de checklists, eventos, despesas e leituras do odômetro</td>
     <td>Execução de contrato de trabalho</td>
   </tr>
   <tr>
+    <td>Dados de outras pessoas que aparecem no uso do App: quem recebe a mercadoria (nome, CPF ou RG e nota ao atendimento), o favorecido de um evento com valor e os fornecedores e vendedores das ordens de compra</td>
+    <td>Legítimo interesse da empresa (Art. 7º, IX) — comprovar as entregas e controlar as despesas e as compras</td>
+  </tr>
+  <tr>
+    <td>Exibição da jornada de trabalho e registro das respostas às confirmações de parada</td>
+    <td>Cumprimento de obrigação legal (Art. 7º, II) — controle da jornada do motorista profissional (Lei 13.103/2015) / Execução de contrato de trabalho</td>
+  </tr>
+  <tr>
     <td>Georreferenciamento de lançamentos</td>
-    <td>Legítimo interesse (auditoria e rastreabilidade)</td>
+    <td>Legítimo interesse da empresa (Art. 7º, IX) — auditoria e rastreabilidade</td>
   </tr>
   <tr>
     <td>Fotografias como comprovantes</td>
-    <td>Legítimo interesse (auditoria) / Execução de contrato</td>
+    <td>Legítimo interesse da empresa (Art. 7º, IX) — auditoria / Execução de contrato de trabalho</td>
+  </tr>
+  <tr>
+    <td>Exibição e autorização de ordens de compra, com registro de quem autorizou</td>
+    <td>Execução de contrato de trabalho / Legítimo interesse da empresa (controle e auditoria das compras)</td>
+  </tr>
+  <tr>
+    <td>Registro e acompanhamento de solicitações de suprimentos</td>
+    <td>Execução de contrato de trabalho</td>
+  </tr>
+  <tr>
+    <td>Envio de notificações ao aparelho (alertas da jornada e ordens de compra para autorizar)</td>
+    <td>Legítimo interesse (Art. 7º, IX) da empresa, que envia os avisos da jornada e das compras, e da Forbos, que guarda o token do aparelho para entregá-los</td>
   </tr>
   <tr>
     <td>Segurança e prevenção de abuso: limite de tentativas de login e de envio de código por endereço IP e por CPF</td>
-    <td>Legítimo interesse (Art. 7º, IX)</td>
+    <td>Legítimo interesse da Forbos (Art. 7º, IX)</td>
   </tr>
   <tr>
-    <td>Guarda dos registros de acesso à aplicação e diagnóstico de falhas</td>
-    <td>Cumprimento de obrigação legal (Art. 7º, II) — Marco Civil da Internet, art. 15 / Legítimo interesse (Art. 7º, IX)</td>
+    <td>Guarda da data, da hora e do endereço IP de cada acesso ao servidor</td>
+    <td>Cumprimento de obrigação legal (Art. 7º, II) — Marco Civil da Internet, art. 15</td>
+  </tr>
+  <tr>
+    <td>Guarda das demais informações dos registros de acesso (identificação do programa, endereço solicitado e resultado) e dos registros de funcionamento do servidor, para segurança e diagnóstico de falhas</td>
+    <td>Legítimo interesse da Forbos (Art. 7º, IX)</td>
+  </tr>
+  <tr>
+    <td>Exibição do mapa da rota e da fonte (tipo de letra) das telas, que leva o endereço IP do aparelho ao OpenStreetMap e ao Google (seção 4)</td>
+    <td>Legítimo interesse da Forbos (Art. 7º, IX) — funcionamento das telas do App</td>
   </tr>
 </table>
 
@@ -130,39 +226,86 @@ mercadoria, quando o motorista procura essa pessoa no cadastro.
 <strong>Nós não vendemos seus dados.</strong> O compartilhamento é limitado ao estritamente necessário:
 </p>
 <ul>
-  <li><strong>Com sua transportadora empregadora:</strong> todos os dados operacionais coletados pelo App são disponibilizados no ERP da transportadora a que o motorista está vinculado. Essa é a razão de existir do App.</li>
-  <li><strong>Com provedores de infraestrutura:</strong> usamos servidores próprios hospedados em VPS no Brasil para processar e armazenar os dados. Em nenhum momento os dados transitam por serviços fora do nosso controle.</li>
-  <li><strong>Com o Meta/WhatsApp:</strong> exclusivamente o número de telefone é compartilhado para envio do código de verificação. Nenhum outro dado é transmitido via WhatsApp.</li>
+  <li><strong>Com a empresa a que você está vinculado:</strong> todos os dados operacionais coletados pelo App são disponibilizados no ERP dessa empresa. Essa é a razão de existir do App. Quando uma ordem de compra autorizada pelo App não pode ser enviada automaticamente ao fornecedor, o comprador da empresa recebe um aviso por e-mail com o nome de quem autorizou, a data e a hora.</li>
+  <li><strong>Com provedores de infraestrutura:</strong> usamos servidores próprios hospedados em VPS no Brasil para processar e armazenar os dados. Alguns serviços de terceiros participam do funcionamento do App, e cada um recebe apenas o necessário para a sua função, como descrito nos itens a seguir.</li>
+  <li><strong>Com o Google (Firebase Cloud Messaging) e, no iPhone, com a Apple (serviço de notificações da Apple, APNs):</strong> esses serviços entregam as notificações do App. Eles recebem o token de notificação do aparelho e o texto de cada aviso — por exemplo, o número de uma ordem de compra, o nome do fornecedor e o valor, ou os horários de uma parada da jornada de trabalho. O App se conecta a esses serviços sempre que é aberto, mesmo antes do login. Recusar ou revogar a permissão de notificações impede só que os avisos apareçam na tela: o token do aparelho pode continuar registrado em nossos servidores, e os avisos, com o texto deles, podem continuar sendo enviados ao aparelho por esses serviços.</li>
+  <li><strong>Com o Google (serviço de e-mail usado pela Forbos):</strong> as ordens de compra autorizadas pelo App são enviadas ao fornecedor por e-mail, e os avisos ao comprador também. Esses e-mails passam pelo servidor de e-mail do Google, que recebe o conteúdo deles: a ordem de compra e os endereços de e-mail dos destinatários. O e-mail ao fornecedor leva também o e-mail do comprador (ou, se ele não tiver, o e-mail de cópia da empresa) como endereço para resposta. O aviso ao comprador leva o fornecedor e o valor da ordem, o nome de quem autorizou, com a data e a hora, e, quando não foi possível confirmar o envio, os e-mails do fornecedor para os quais a ordem pode ter sido enviada.</li>
+  <li><strong>Com a Meta (WhatsApp):</strong> o número de celular e o código de verificação, de uso único, são enviados pela plataforma oficial do WhatsApp Business (Cloud API) para que o código chegue até você. Nenhum outro dado é transmitido via WhatsApp.</li>
+  <li><strong>Com a Fundação OpenStreetMap:</strong> na tela do mapa da rota, o aparelho baixa as imagens do mapa diretamente dos servidores do OpenStreetMap. Com isso, esses servidores recebem o endereço IP do aparelho, a identificação do App e a região do mapa que está sendo exibida. A sua posição é marcada no mapa pelo próprio aparelho e não é enviada ao OpenStreetMap. Se você centralizar o mapa na sua posição, as imagens pedidas são as da região em que você está, o que indica a esses servidores a sua localização aproximada.</li>
+  <li><strong>Com o Google (Google Fonts):</strong> nas primeiras vezes em que é aberto, o App baixa dos servidores do Google a fonte (tipo de letra) usada nas telas, e esses servidores recebem o endereço IP do aparelho. Depois disso, a fonte fica guardada no aparelho.</li>
   <li><strong>Por obrigação legal:</strong> caso determinado por autoridade competente (fiscalização, ordem judicial, etc.).</li>
 </ul>
 
 <h2>5. Onde e por quanto tempo guardamos</h2>
 <p>
-Os dados são armazenados em servidores localizados no Brasil. A retenção segue as
-regras fiscais e trabalhistas aplicáveis à transportadora empregadora — tipicamente
-5 anos para dados operacionais (documentos fiscais, eventos de entrega) e pelo
-período do contrato de trabalho para dados do motorista.
+Os dados são armazenados em servidores localizados no Brasil. Os serviços de terceiros
+descritos na seção 4 (Google, Apple, Meta e Fundação OpenStreetMap) podem tratar os dados que
+recebem em servidores fora do Brasil, conforme as políticas de privacidade de cada um. A retenção
+dos dados de que a empresa é a controladora segue as regras fiscais e trabalhistas aplicáveis a
+ela — tipicamente 5 anos para dados operacionais (documentos fiscais, eventos de entrega) e
+pelo período do contrato de trabalho para o cadastro do usuário no ERP da empresa. Os dados de
+acesso e de segurança, que a Forbos trata como controladora (seção 1), seguem o que está
+descrito na seção 2.2 e no fim desta seção.
 </p>
 <p>
-No dispositivo do motorista, o App mantém um cache local (SQLite criptografado e
-tokens em secure storage) para permitir o funcionamento offline. Esse cache é
-apagado no logout.
+No módulo de ordens de compra, o registro de controle de cada autorização (que contém o
+CPF e o código de usuário do gestor e os e-mails de destino da ordem) é apagado depois de
+90 dias, e o registro das ordens já avisadas por
+notificação, depois de 7 dias. A autorização em si fica registrada no ERP da empresa e
+segue as regras de guarda dela.
 </p>
+<p>
+No aparelho, para funcionar sem internet, o App guarda dados em um banco de dados local,
+protegido pelo isolamento que o sistema operacional dá a cada aplicativo. Os tokens
+de acesso ficam no armazenamento seguro do sistema (Keychain no iPhone, Keystore no Android).
+</p>
+<p>
+No iPhone, os dados do App podem entrar no backup do aparelho (no iCloud ou em um computador),
+conforme os ajustes de backup do dono do iPhone. Isso inclui esse banco de dados e as
+preferências do App. No backup do iCloud, eles ficam na conta Apple conectada ao aparelho; no
+backup feito em um computador, ficam nesse computador. No Android, o backup automático dos
+dados do App está desligado: eles não vão para o backup na conta do Google.
+</p>
+<p>
+No logout, o App apaga as cópias locais dos dados, com quatro exceções, que continuam no aparelho:
+</p>
+<ul>
+  <li><strong>A fila de envios</strong>: respostas de checklist com as fotos, leituras do
+  odômetro com a foto do painel, solicitações de suprimentos e respostas às confirmações de
+  parada da jornada. Os itens que ainda não chegaram ao servidor continuam guardados no aparelho,
+  aguardando o envio. Os itens já enviados também continuam no aparelho. As respostas de
+  checklist (com as fotos) e as respostas às confirmações de parada ficam guardadas até o App
+  ser desinstalado.
+  As solicitações de suprimentos e as leituras do odômetro ficam até o App confirmar, numa
+  consulta seguinte ao servidor, que elas chegaram, ou até o App ser desinstalado. Um item que
+  o servidor recusa em definitivo também continua guardado no aparelho.</li>
+  <li><strong>Uma segunda cópia das suas respostas às confirmações de parada da jornada</strong>,
+  separada da fila de envios, que o App usa para não repetir a pergunta sobre a mesma parada.
+  Ela também fica guardada até o App ser desinstalado.</li>
+  <li><strong>O seu CPF, se você marcou "Lembrar CPF"</strong> na tela de entrada. Ele só é
+  apagado quando você toca em Entrar com a opção desmarcada, ou quando o App é desinstalado.</li>
+  <li><strong>Os PDFs de documentos fiscais (como o DANFE) que você abriu ou compartilhou pelo
+  App</strong>. Para entregar o documento ao leitor de PDF ou ao compartilhamento, o App grava
+  uma cópia numa pasta temporária do aparelho, que pode ficar ali até o próprio sistema do
+  aparelho liberar espaço ou até o App ser desinstalado. A cópia entregue a outro aplicativo segue as regras desse
+  aplicativo.</li>
+</ul>
 
 <p>
 Os registros técnicos do servidor (logs de acesso) guardam, para cada acesso, o endereço IP, a
 identificação do programa que fez a requisição, a data e a hora, o endereço solicitado e o
 resultado, por <strong>6 meses</strong>, prazo do Marco Civil da Internet (Lei 12.965/2014,
 art. 15), para segurança e diagnóstico. Os limites de tentativas usam o endereço IP e o CPF só
-em memória, por no máximo quinze minutos.
+em memória, por no máximo quinze minutos. Os registros de funcionamento do servidor, descritos
+na seção 2.8, servem para suporte e diagnóstico.
 </p>
 
 <h2>6. Segurança</h2>
 <ul>
   <li>Toda a comunicação entre o App e nossos servidores usa <strong>HTTPS/TLS 1.2+</strong></li>
-  <li>Senhas e tokens são armazenados em <strong>storage criptografado</strong> do sistema operacional (Android Keystore / iOS Keychain)</li>
-  <li>Sessões expiram automaticamente e exigem reautenticação</li>
-  <li>O acesso é vinculado ao dispositivo: cada celular precisa ser autorizado via código por WhatsApp antes do primeiro uso</li>
+  <li>O acesso é feito pelo CPF, e o servidor pode pedir também um código enviado por WhatsApp ao celular cadastrado. Os tokens de acesso são armazenados no <strong>armazenamento criptografado</strong> do sistema operacional (Android Keystore / iOS Keychain)</li>
+  <li>A sessão é encerrada depois de um período sem uso do App, ou quando a empresa retira o seu acesso; aí é preciso entrar de novo</li>
+  <li>A autorização de ordens de compra exige a confirmação pela biometria ou pela senha do aparelho; em um celular sem bloqueio de tela configurado, o App não permite autorizar</li>
 </ul>
 
 <h2>7. Seus direitos (LGPD)</h2>
@@ -178,12 +321,21 @@ Como titular de dados, você pode, a qualquer momento, solicitar:
   <li>Eliminação dos dados tratados com base no seu consentimento</li>
   <li>Informação sobre compartilhamento</li>
   <li>Revogação do consentimento</li>
+  <li>Oposição a um tratamento feito sem o seu consentimento, se ele descumprir a LGPD</li>
 </ul>
 
 <p>
-Como o cadastro inicial é feito pela transportadora empregadora, o primeiro canal
-para exercer esses direitos é o setor administrativo dela. Se preferir, você pode
-falar diretamente com a Forbos pelos contatos abaixo.
+Hoje nenhum tratamento de dados do App tem o seu consentimento como base legal (veja a seção 3).
+As permissões do celular (seção 8) são outra coisa: elas ligam ou desligam funções do aparelho.
+Você também pode apresentar reclamação à Autoridade Nacional de Proteção de Dados (ANPD).
+</p>
+
+<p>
+Para os dados operacionais (viagens, jornada, ordens de compra e solicitações de suprimentos),
+de que a empresa a que você está vinculado é a controladora, o primeiro canal para exercer
+esses direitos é o setor administrativo dela; se preferir, você também pode falar com a Forbos.
+Para os dados de acesso e de segurança do App (seção 1), fale diretamente com a Forbos. Os
+contatos da Forbos estão na seção 11.
 </p>
 
 <h2>8. Permissões solicitadas no dispositivo</h2>
@@ -196,36 +348,46 @@ falar diretamente com a Forbos pelos contatos abaixo.
   </tr>
   <tr>
     <td>Câmera</td>
-    <td>Captura de fotos para checklists, eventos e despesas</td>
-    <td>Sim (para usar a funcionalidade de foto)</td>
+    <td>Captura de fotos para checklists, eventos, despesas e do painel do veículo na leitura do odômetro</td>
+    <td>Sim (para usar as funcionalidades de foto, inclusive a leitura do odômetro, que exige a foto do painel)</td>
   </tr>
   <tr>
     <td>Localização (quando em uso)</td>
-    <td>Georreferenciamento de eventos e despesas</td>
-    <td>Sim (para registrar eventos/despesas)</td>
-  </tr>
-  <tr>
-    <td>Acesso à galeria</td>
-    <td>Escolher fotos existentes e salvar capturas</td>
-    <td>Opcional</td>
+    <td>Georreferenciamento de eventos, despesas, leituras do odômetro e respostas às confirmações de parada da jornada; no mapa da rota, mostrar a sua posição, sem enviá-la à Forbos</td>
+    <td>Sim, para registrar eventos e despesas. Na leitura do odômetro e na resposta à confirmação de parada, o registro é feito sem a localização se a permissão for negada.</td>
   </tr>
   <tr>
     <td>Internet</td>
     <td>Comunicação com os servidores Forbos</td>
     <td>Sim</td>
   </tr>
+  <tr>
+    <td>Notificações</td>
+    <td>Receber alertas da jornada e avisos de ordens de compra para autorizar</td>
+    <td>Opcional. Recusar impede só a exibição dos avisos; o envio pelos serviços do Google e da Apple pode continuar (veja a seção 4).</td>
+  </tr>
+  <tr>
+    <td>Biometria (Face ID ou impressão digital)</td>
+    <td>Confirmar a autorização de ordens de compra; a verificação é feita pelo próprio aparelho</td>
+    <td>Sim, para autorizar ordens de compra (a senha do aparelho também serve)</td>
+  </tr>
 </table>
 
 <p>
-Todas as permissões são solicitadas no momento do uso (runtime permissions) e podem
-ser revogadas a qualquer momento nas configurações do sistema operacional. Revogar
+As permissões de câmera e de localização são pedidas no momento do uso; a de notificações,
+logo depois do primeiro login. No Android, o uso da biometria não depende de
+uma permissão pedida ao usuário; nos iPhones com Face ID, o sistema pede essa permissão na
+primeira autorização de uma ordem de compra. As permissões de câmera, localização e
+notificações, e a de Face ID no iPhone, podem ser revogadas a qualquer momento nas
+configurações do sistema operacional. Revogar
 uma permissão desabilita apenas a funcionalidade que depende dela — o restante do
 App continua funcionando.
 </p>
 
 <h2>9. Menores de idade</h2>
 <p>
-O App é destinado exclusivamente a motoristas profissionais maiores de 18 anos.
+O App é destinado exclusivamente a profissionais maiores de 18 anos vinculados a empresas
+clientes da Forbos.
 Não coletamos intencionalmente dados de menores.
 </p>
 
@@ -234,7 +396,7 @@ Não coletamos intencionalmente dados de menores.
 Podemos atualizar esta política quando houver mudanças relevantes na operação do
 App ou na legislação. A versão mais recente estará sempre disponível nesta mesma
 URL. Alterações significativas serão comunicadas via notificação dentro do App ou
-pelo canal da transportadora.
+pelo canal da empresa.
 </p>
 
 <h2>11. Contato</h2>
@@ -246,8 +408,9 @@ pelo canal da transportadora.
 </div>
 
 <p class="meta" style="margin-top: 32px;">
-  Esta política se aplica ao aplicativo Forbos Motorista (ID: forbos.log.mobile) nas
-  versões Android (Google Play) e iOS (App Store).
+  Esta política se aplica ao aplicativo Forbos (ID: forbos.log.mobile) nas
+  versões Android (Google Play) e iOS (App Store). O aplicativo Forbos Omnichannel tem
+  <a href="../privacidade-app-omnichannel/">política de privacidade própria</a>.
 </p>
 
 </body>
