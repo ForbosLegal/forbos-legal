@@ -22,7 +22,7 @@
 <body>
 
 <h1>Política de Privacidade — Forbos</h1>
-<p class="meta">Última atualização: 7 de dezembro de 2026</p>
+<p class="meta">Última atualização: 22 de dezembro de 2026</p>
 
 <p>
 Esta Política de Privacidade descreve como o aplicativo <strong>Forbos</strong> ("o App")
@@ -32,12 +32,13 @@ identificador nas lojas (forbos.log.mobile).
 </p>
 <p>
 O App é de uso exclusivo de pessoas vinculadas a uma empresa cliente do ERP Forbos Logística
-(em geral, uma transportadora), identificadas pelo CPF. Hoje, ele é usado por:
+(em geral, uma transportadora), identificadas pelo CPF. O App é usado por:
 </p>
 <ul>
   <li><strong>motoristas</strong> das transportadoras clientes, durante as viagens;</li>
   <li><strong>gestores</strong> que autorizam as ordens de compra da empresa;</li>
-  <li><strong>funcionários que pedem suprimentos</strong> (produtos e serviços) à área de compras da empresa.</li>
+  <li><strong>funcionários que pedem suprimentos</strong> (produtos e serviços) à área de compras da empresa;</li>
+  <li>a partir da versão 1.5.0, <strong>borracheiros, encarregados do setor de pneus e gestores de frota</strong> das empresas que usam a gestão de pneus pelo App.</li>
 </ul>
 <p>
 O que cada pessoa vê no App depende do perfil de acesso cadastrado para ela. Nesta política,
@@ -48,8 +49,8 @@ está vinculado.
 <h2>1. Quem é o controlador dos dados</h2>
 <p>
 A empresa a que você está vinculado é a <strong>controladora</strong> dos dados operacionais
-tratados pelo App (viagens, jornada de trabalho, ordens de compra e solicitações de
-suprimentos). É ela que faz o seu cadastro no sistema e decide como esses dados são usados no
+tratados pelo App (viagens, jornada de trabalho, ordens de compra, solicitações de
+suprimentos e aferições de pneus). É ela que faz o seu cadastro no sistema e decide como esses dados são usados no
 ERP dela. Nesses dados, a <strong>Forbos Tecnologia LTDA</strong> (CNPJ 30.554.135/0001-60)
 atua como <strong>operadora</strong>: trata os dados em nome da empresa, fornecendo a
 plataforma tecnológica.
@@ -72,9 +73,9 @@ de funcionamento do servidor.
 
 <h3>2.2 Dados do dispositivo</h3>
 <ul>
-  <li>Identificador do aparelho — usado na segurança do acesso ao App.</li>
+  <li>Identificador do aparelho — usado na segurança do acesso ao App. Ele fica guardado no próprio aparelho e não é apagado no logout.</li>
   <li>Nome e modelo do aparelho e plataforma (Android/iOS) — apenas para suporte técnico. No iPhone, o nome do aparelho pode ser o que o dono deu a ele nos ajustes e, por isso, conter o nome da pessoa.</li>
-  <li><strong>Token de notificação</strong> — código que o serviço de notificações do Google (Firebase Cloud Messaging) gera para o aparelho receber os avisos do App. Ele fica guardado em nossos servidores associado ao seu CPF e ao aparelho.</li>
+  <li><strong>Token de notificação</strong> — código que o serviço de notificações do Google (Firebase Cloud Messaging) gera para o aparelho receber os avisos do App. Ele fica guardado em nossos servidores associado ao seu CPF e ao aparelho. A partir da versão 1.5.0, no logout, o App pede aos nossos servidores que apaguem esse token e tenta descartá-lo também no serviço do Google; se o pedido não for atendido (por exemplo, sem internet ou com a sessão já encerrada), o token pode continuar registrado em nossos servidores.</li>
 </ul>
 <p>
 O registro do aparelho em nossos servidores (identificador, nome e modelo e plataforma) não é
@@ -119,8 +120,9 @@ apagado automaticamente; para pedir a remoção, use os contatos da seção 11.
 </ul>
 <p>
 A solicitação fica guardada no aparelho enquanto você a prepara. Depois de enviada, ela continua
-no aparelho até o App confirmar, ao consultar o seu histórico de solicitações no servidor, que
-ela chegou (veja a seção 5). Isso permite que o App funcione mesmo sem internet. Pelo mesmo motivo, o App guarda no aparelho a lista
+na fila de envios do aparelho até aparecer no seu histórico de solicitações, que o App consulta no servidor. A
+partir da versão 1.5.0, ela sai da fila também quando passam 7 dias desde que o servidor respondeu que
+a recebeu (veja a seção 5). Isso permite que o App funcione mesmo sem internet. Pelo mesmo motivo, o App guarda no aparelho a lista
 de produtos e serviços, a de centros de custo e a de empresas, além do histórico e do detalhe
 das suas solicitações.
 </p>
@@ -147,7 +149,36 @@ parada que o sistema tinha registrado, a resposta escolhida e se ela concorda co
 registro. No módulo de suprimentos, quando uma solicitação é criada, ficam registrados o número
 dela, o código interno da pessoa e da empresa no ERP e o número de itens. Em situações de erro,
 como uma solicitação recusada, ficam registrados o motivo, o código da empresa a que você está
-vinculado e parte do seu CPF, mascarada.
+vinculado e parte do seu CPF, mascarada. A cada consulta ou envio feito no módulo de pneus, ficam registrados
+parte do seu CPF, mascarada, e, quando houver, o código interno com que o ERP identifica você e
+o número do pneu, além do resultado; quando o registro das aferições (seção 2.9) não pode ser
+gravado, também o identificador da aferição, a data e a hora da medição e o motivo.
+</p>
+
+<h3>2.9 Aferições de pneus</h3>
+<p>
+A partir da versão 1.5.0, nas empresas que usam a gestão de pneus pelo App, o borracheiro mede
+os pneus dos veículos da frota, e o encarregado do setor de pneus e o gestor de frota consultam
+essas medições. Esse módulo não usa a localização nem a câmera do aparelho.
+</p>
+<ul>
+  <li><strong>Medição</strong>: o pneu e a posição dele no veículo, a profundidade de cada sulco, a pressão aferida e a calibrada e a data e a hora da medição. A posição serve para conferir que o pneu medido é o que está montado ali. No ERP da empresa, a medição (sulcos e pressão, com a data e a hora) é gravada no mesmo lugar das medições feitas no próprio ERP. Se a empresa registra no ERP quem altera essas informações, a medição fica ligada ao seu usuário do ERP.</li>
+  <li><strong>Registro das aferições feitas pelo App</strong>: para cada aferição que é gravada no ERP da empresa ou que os nossos servidores recusam ao conferi-la com o ERP, e para cada aferição que você descarta no App, quando o descarte chega aos nossos servidores, eles guardam, em regra, a empresa, o código com que o ERP da empresa identifica você (não o seu CPF), o identificador da aferição, o pneu, a posição, o veículo, os valores medidos (com o desenho do pneu), a data e a hora da medição e do recebimento, a versão do App e o resultado (gravada no ERP, recusada ou descartada, com o motivo). Enquanto está recusada, ou depois de descartada, a aferição não está no ERP: fora do seu aparelho (seção 5), esse registro é o único lugar onde os valores medidos dela podem ficar.</li>
+</ul>
+<p>
+O registro das aferições serve para conferir as medições recusadas e descartadas e quem fez
+cada medição pelo App, e para perceber quando chegam envios demais de uma mesma pessoa num só
+dia, o que pode indicar um defeito no aparelho ou o uso indevido do acesso. A Forbos não usa
+esse registro para medir a produtividade de ninguém. Só a Forbos o consulta: no acompanhamento
+do serviço, para suporte ou a pedido da empresa; e ele é apagado 24 meses depois de recebido
+(seção 5). Se a empresa pedir, a Forbos pode passar a ela informações desse registro; pelo código
+do usuário, a empresa sabe, no ERP dela, quem fez cada aferição. O uso que a empresa fizer
+dessas informações segue as regras dela, como controladora (seção 1).
+</p>
+<p>
+Para funcionar sem internet, o App guarda no aparelho a lista da frota, os veículos que você já abriu no App,
+com os pneus e as medições anteriores deles, e uma cópia de cada aferição salva (veja a seção
+5). A lista da frota, os veículos e as medições anteriores são apagados no logout.
 </p>
 
 <h2>3. Para que usamos os dados</h2>
@@ -198,11 +229,15 @@ vinculado e parte do seu CPF, mascarada.
     <td>Execução de contrato de trabalho</td>
   </tr>
   <tr>
+    <td>Gravação das aferições de pneus no ERP da empresa e registro das aferições feitas pelo App, para conferir recusas, descartes e autoria (seção 2.9)</td>
+    <td>Legítimo interesse da empresa (Art. 7º, IX) — controle da manutenção da frota e auditoria das medições / Execução de contrato de trabalho</td>
+  </tr>
+  <tr>
     <td>Envio de notificações ao aparelho (alertas da jornada e ordens de compra para autorizar)</td>
     <td>Legítimo interesse (Art. 7º, IX) da empresa, que envia os avisos da jornada e das compras, e da Forbos, que guarda o token do aparelho para entregá-los</td>
   </tr>
   <tr>
-    <td>Segurança e prevenção de abuso: limite de tentativas de login e de envio de código por endereço IP e por CPF</td>
+    <td>Segurança e prevenção de abuso: limite de tentativas de login e de envio de código por endereço IP e por CPF, e identificação de envios demais de aferições de pneus de uma mesma pessoa num só dia (seção 2.9)</td>
     <td>Legítimo interesse da Forbos (Art. 7º, IX)</td>
   </tr>
   <tr>
@@ -225,9 +260,9 @@ vinculado e parte do seu CPF, mascarada.
 <strong>Nós não vendemos seus dados.</strong> O compartilhamento é limitado ao estritamente necessário:
 </p>
 <ul>
-  <li><strong>Com a empresa a que você está vinculado:</strong> todos os dados operacionais coletados pelo App são disponibilizados no ERP dessa empresa. Essa é a razão de existir do App. Quando uma ordem de compra autorizada pelo App não pode ser enviada automaticamente ao fornecedor, o comprador da empresa recebe um aviso por e-mail com o nome de quem autorizou, a data e a hora.</li>
+  <li><strong>Com a empresa a que você está vinculado:</strong> todos os dados operacionais coletados pelo App são disponibilizados no ERP dessa empresa. Essa é a razão de existir do App. A exceção são as aferições de pneus recusadas ou descartadas, que não chegam ao ERP: em regra, as que chegam aos nossos servidores ficam no registro das aferições (seção 2.9), e a Forbos pode passar à empresa, quando ela pede, informações desse registro. Quando uma ordem de compra autorizada pelo App não pode ser enviada automaticamente ao fornecedor, o comprador da empresa recebe um aviso por e-mail com o nome de quem autorizou, a data e a hora.</li>
   <li><strong>Com provedores de infraestrutura:</strong> usamos servidores próprios hospedados em VPS no Brasil para processar e armazenar os dados. Alguns serviços de terceiros participam do funcionamento do App, e cada um recebe apenas o necessário para a sua função, como descrito nos itens a seguir.</li>
-  <li><strong>Com o Google (Firebase Cloud Messaging) e, no iPhone, com a Apple (serviço de notificações da Apple, APNs):</strong> esses serviços entregam as notificações do App. Eles recebem o token de notificação do aparelho e o texto de cada aviso — por exemplo, o número de uma ordem de compra, o nome do fornecedor e o valor, ou os horários de uma parada da jornada de trabalho. O App se conecta a esses serviços sempre que é aberto, mesmo antes do login. Recusar ou revogar a permissão de notificações impede só que os avisos apareçam na tela: o token do aparelho pode continuar registrado em nossos servidores, e os avisos, com o texto deles, podem continuar sendo enviados ao aparelho por esses serviços.</li>
+  <li><strong>Com o Google (Firebase Cloud Messaging) e, no iPhone, com a Apple (serviço de notificações da Apple, APNs):</strong> esses serviços entregam as notificações do App. Eles recebem o token de notificação do aparelho e o texto de cada aviso — por exemplo, o número de uma ordem de compra, o nome do fornecedor e o valor, ou os horários de uma parada da jornada de trabalho. O App se conecta a esses serviços sempre que é aberto, mesmo antes do login. Recusar ou revogar a permissão de notificações impede só que os avisos apareçam na tela: o token do aparelho pode continuar registrado em nossos servidores, e os avisos, com o texto deles, podem continuar sendo enviados ao aparelho por esses serviços. No logout, a partir da versão 1.5.0, o App pede aos nossos servidores que apaguem o token de notificação daquele aparelho (seção 2.2).</li>
   <li><strong>Com o Google (serviço de e-mail usado pela Forbos):</strong> as ordens de compra autorizadas pelo App são enviadas ao fornecedor por e-mail, e os avisos ao comprador também. Esses e-mails passam pelo servidor de e-mail do Google, que recebe o conteúdo deles: a ordem de compra e os endereços de e-mail dos destinatários. O e-mail ao fornecedor leva também o e-mail do comprador (ou, se ele não tiver, o e-mail de cópia da empresa) como endereço para resposta. O aviso ao comprador leva o fornecedor e o valor da ordem, o nome de quem autorizou, com a data e a hora, e, quando não foi possível confirmar o envio, os e-mails do fornecedor para os quais a ordem pode ter sido enviada.</li>
   <li><strong>Com a Meta (WhatsApp):</strong> o número de celular e o código de verificação, de uso único, são enviados pela plataforma oficial do WhatsApp Business (Cloud API) para que o código chegue até você. Nenhum outro dado é transmitido via WhatsApp.</li>
   <li><strong>Com a Fundação OpenStreetMap:</strong> na tela do mapa da rota, o aparelho baixa as imagens do mapa diretamente dos servidores do OpenStreetMap. Com isso, esses servidores recebem o endereço IP do aparelho, a identificação do App e a região do mapa que está sendo exibida. A sua posição é marcada no mapa pelo próprio aparelho e não é enviada ao OpenStreetMap. Se você centralizar o mapa na sua posição, as imagens pedidas são as da região em que você está, o que indica a esses servidores a sua localização aproximada.</li>
@@ -254,40 +289,67 @@ notificação, depois de 7 dias. A autorização em si fica registrada no ERP da
 segue as regras de guarda dela.
 </p>
 <p>
+No módulo de pneus, o registro das aferições feitas pelo App (seção 2.9) é apagado 24 meses
+depois de recebido. As medições gravadas no ERP da empresa seguem as regras de guarda dela.
+</p>
+<p>
 No aparelho, para funcionar sem internet, o App guarda dados em um banco de dados local,
 protegido pelo isolamento que o sistema operacional dá a cada aplicativo. Os tokens
 de acesso ficam no armazenamento seguro do sistema (Keychain no iPhone, Keystore no Android).
 </p>
 <p>
-No iPhone, os dados do App podem entrar no backup do aparelho (no iCloud ou em um computador),
-conforme os ajustes de backup do dono do iPhone. Isso inclui esse banco de dados e as
-preferências do App. No backup do iCloud, eles ficam na conta Apple conectada ao aparelho; no
-backup feito em um computador, ficam nesse computador. No Android, o backup automático dos
-dados do App está desligado: eles não vão para o backup na conta do Google.
+No iPhone, a partir da versão 1.5.0, o App marca o banco de dados local para ficar fora do
+backup do aparelho (no iCloud ou em um computador); nas versões anteriores, ele pode entrar
+nesse backup. As preferências do App, como o CPF lembrado (seção 2.1), e o que fica no
+armazenamento seguro do sistema (Keychain), como os dados de acesso da sessão, podem entrar no
+backup,
+conforme os ajustes de backup do dono do iPhone. No backup do iCloud, o que entra fica na conta
+Apple conectada ao aparelho; no backup feito em um computador, fica nesse computador. No
+Android, o backup automático dos dados do App está desligado: eles não vão para o backup na
+conta do Google. A partir da versão 1.5.0, o banco de dados local do App e as preferências dele,
+como o CPF lembrado, também ficam fora da transferência de dados para um aparelho novo.
 </p>
 <p>
-No logout, o App apaga as cópias locais dos dados, com quatro exceções, que continuam no aparelho:
+No logout, o App apaga as cópias locais dos dados, com as exceções abaixo, que podem continuar no aparelho pelo tempo descrito em cada uma:
 </p>
 <ul>
   <li><strong>A fila de envios</strong>: respostas de checklist com as fotos, leituras do
-  odômetro com a foto do painel, solicitações de suprimentos e respostas às confirmações de
-  parada da jornada. Os itens que ainda não chegaram ao servidor continuam guardados no aparelho,
-  aguardando o envio. Os itens já enviados também continuam no aparelho. As respostas de
-  checklist (com as fotos) e as respostas às confirmações de parada ficam guardadas até o App
-  ser desinstalado.
-  As solicitações de suprimentos e as leituras do odômetro ficam até o App confirmar, numa
-  consulta seguinte ao servidor, que elas chegaram, ou até o App ser desinstalado. Um item que
-  o servidor recusa em definitivo também continua guardado no aparelho.</li>
+  odômetro com a foto do painel, solicitações de suprimentos, respostas às confirmações de
+  parada da jornada e aferições de pneus. Os itens que ainda não chegaram ao servidor continuam
+  guardados no aparelho, aguardando o envio. Um item que o servidor recusa em definitivo
+  continua guardado até o App ser desinstalado; uma aferição de pneu recusada que você reenvia
+  pelo App volta a aguardar o envio. A partir da versão 1.5.0, o App apaga
+  cada item já enviado depois de passados 7 dias da confirmação do recebimento pelo servidor; as
+  solicitações de suprimentos e as leituras do odômetro podem sair antes, quando o App confirma, numa consulta seguinte ao
+  servidor, que elas chegaram. Nas versões anteriores, os itens já enviados também continuam no
+  aparelho: as respostas de checklist (com as fotos) e as respostas às confirmações de parada,
+  até o App ser desinstalado; as solicitações de suprimentos e as leituras do odômetro, até o
+  App confirmar que elas chegaram ou até o App ser desinstalado.</li>
   <li><strong>Uma segunda cópia das suas respostas às confirmações de parada da jornada</strong>,
   separada da fila de envios, que o App usa para não repetir a pergunta sobre a mesma parada.
-  Ela também fica guardada até o App ser desinstalado.</li>
+  Ela fica guardada até o App ser desinstalado.</li>
   <li><strong>O seu CPF, se você marcou "Lembrar CPF"</strong> na tela de entrada. Ele só é
   apagado quando você toca em Entrar com a opção desmarcada, ou quando o App é desinstalado.</li>
   <li><strong>Os PDFs de documentos fiscais (como o DANFE) que você abriu ou compartilhou pelo
   App</strong>. Para entregar o documento ao leitor de PDF ou ao compartilhamento, o App grava
-  uma cópia numa pasta temporária do aparelho, que pode ficar ali até o próprio sistema do
-  aparelho liberar espaço ou até o App ser desinstalado. A cópia entregue a outro aplicativo segue as regras desse
-  aplicativo.</li>
+  uma cópia numa pasta temporária do aparelho. A partir da versão 1.5.0, o App apaga essas
+  cópias no fim da sessão (no logout ou quando a sessão é encerrada; veja a seção 6) e, quando é aberto, as que têm
+  mais de 24 horas; nas versões anteriores, elas podem ficar ali até o próprio sistema do
+  aparelho liberar espaço ou até o App ser desinstalado. No Android, quando você compartilha o
+  documento, o App entrega ao compartilhamento uma segunda cópia, numa pasta temporária dele,
+  que é substituída no compartilhamento seguinte e pode ficar ali até o próprio sistema do
+  aparelho liberar espaço ou até o App ser desinstalado. A cópia entregue a outro aplicativo
+  segue as regras desse aplicativo.</li>
+  <li><strong>A cópia das aferições de pneus que você salvou</strong>. Ela fica ligada a você:
+  outra pessoa que entrar no App no mesmo aparelho não a vê nem a envia. A cópia de uma aferição
+  já gravada no ERP é apagada a partir de 2 dias depois da confirmação do servidor; a de uma
+  aferição que você descartou antes de ela ser enviada, a partir de 2 dias depois da medição; a
+  de uma aferição recusada, a partir de 90 dias depois da recusa; e a de uma aferição descartada
+  depois de enviada, a partir de 90 dias depois da medição. A cópia de uma aferição, ou de um
+  descarte, que ainda aguarda o envio não é apagada por essa limpeza. Essa limpeza acontece quando o módulo de pneus é
+  aberto com internet e com a hora do aparelho certa; se o módulo não for mais aberto naquele
+  aparelho, a cópia fica até o App ser desinstalado. Essa cópia é separada da fila de envios
+  (item acima), onde a aferição recusada também continua guardada.</li>
 </ul>
 
 <p>
@@ -330,7 +392,8 @@ Você também pode apresentar reclamação à Autoridade Nacional de Proteção 
 </p>
 
 <p>
-Para os dados operacionais (viagens, jornada, ordens de compra e solicitações de suprimentos),
+Para os dados operacionais (viagens, jornada, ordens de compra, solicitações de suprimentos e
+aferições de pneus),
 de que a empresa a que você está vinculado é a controladora, o primeiro canal para exercer
 esses direitos é o setor administrativo dela; se preferir, você também pode falar com a Forbos.
 Para os dados de acesso e de segurança do App (seção 1), fale diretamente com a Forbos. Os
